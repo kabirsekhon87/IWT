@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 4
+File(s) Included: Practical_4.html, Practical_4.txt
+
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Details:
+Complete HTML5/CSS3 implementation for Practical 4.

@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 15
+File(s) Included: Practical_15.html, Practical_15.txt
+
+Aim:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Details:
+Complete HTML5/CSS3 implementation for Practical 15.

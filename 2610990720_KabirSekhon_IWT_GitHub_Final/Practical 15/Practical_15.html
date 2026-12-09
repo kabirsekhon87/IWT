@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Pulse - Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #0f172a; font-size: 1rem; }
+    header { background: #0f172a; color: #fff; padding: 3vh 4vw; text-align: center; }
+    nav { background: #1e293b; padding: 1.5vh 4vw; text-align: center; }
+    nav a { color: #e2e8f0; margin: 0 1.2rem; text-decoration: none; font-weight: bold; font-size: 0.95rem; }
+    .grid { display: flex; flex-wrap: wrap; gap: 1.2rem; padding: 3vh 4vw; }
+    .article { flex: 1 1 44%; background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1.2rem; }
+    .badge { display: inline-block; background: #dbeafe; color: #1d4ed8; font-size: 0.75rem; font-weight: bold; padding: 3px 8px; border-radius: 4px; }
+    /* Tablet Breakpoint */
+    @media (max-width: 900px) { .article { flex: 1 1 48%; } }
+    /* Mobile Breakpoint */
+    @media (max-width: 600px) { .article { flex: 1 1 100%; } nav a { display: block; margin: 6px 0; } }
+  </style>
+</head>
+<body>
+  <header><h1 style="margin:0;font-size:1.9rem;">THE CAMPUS CHRONICLE</h1><p style="margin:4px 0 0;color:#94a3b8;">Responsive News Portal (Desktop • Tablet • Mobile)</p></header>
+  <nav><a href="#">National</a><a href="#">Technology</a><a href="#">Campus</a><a href="#">Sports</a></nav>
+  <main class="grid">
+    <article class="article"><span class="badge">TECHNOLOGY</span><h3>AI Lab Opens New GPU Cluster</h3><p>Students gain access to high-speed compute nodes for machine learning and web projects.</p></article>
+    <article class="article"><span class="badge">CAMPUS</span><h3>Annual Hackathon Draws 500+ Teams</h3><p>24-hour coding sprint focuses on sustainable smart-campus web applications.</p></article>
+    <article class="article"><span class="badge">SPORTS</span><h3>Inter-University Cricket Finals</h3><p>Chitkara Tigers advance to the championship round after a thrilling semifinal win.</p></article>
+    <article class="article"><span class="badge">EDUCATION</span><h3>New Web Standards Curriculum</h3><p>Focus on semantic HTML5, responsive CSS3, Bootstrap 5, and accessibility audits.</p></article>
+  </main>
+</body>
+</html>

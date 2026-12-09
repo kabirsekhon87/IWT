@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cafe - Flexbox Food Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #fff7ed; margin: 0; padding: 20px; color: #431407; }
+    h1 { text-align: center; color: #c2410c; margin-top: 0; }
+    .menu { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 18px; }
+    .item {
+      flex: 1 1 210px; max-width: 225px; background: #fff; border: 2px solid #fed7aa;
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .item h2 { margin: 0 0 8px; color: #9a3412; font-size: 18px; border-bottom: 2px solid #ffedd5; padding-bottom: 6px; }
+    .tag { display: inline-block; background: #ffedd5; color: #9a3412; padding: 3px 8px; border-radius: 12px; font-size: 12px; font-weight: bold; }
+    .price { font-size: 17px; font-weight: bold; color: #15803d; margin: 10px 0; }
+    button { background: #ea580c; color: #fff; border: none; padding: 8px; border-radius: 6px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Square One Campus Cafe — Food Menu</h1>
+  <div class="menu">
+    <div class="item"><div><h2>Margherita Pizza</h2><span class="tag">Italian</span><p>Fresh mozzarella, basil, and hand-tossed crust.</p></div><div><div class="price">Rs. 240</div><button>Order Now</button></div></div>
+    <div class="item"><div><h2>Veggie Burger</h2><span class="tag">Fast Food</span><p>Crispy patty, lettuce, cheddar, and house dip.</p></div><div><div class="price">Rs. 140</div><button>Order Now</button></div></div>
+    <div class="item"><div><h2>Alfredo Pasta</h2><span class="tag">Chef Special</span><p>Creamy garlic parmesan penne with herbs.</p></div><div><div class="price">Rs. 210</div><button>Order Now</button></div></div>
+    <div class="item"><div><h2>Grilled Sandwich</h2><span class="tag">Snacks</span><p>Toasted sourdough with spiced paneer &amp; veggies.</p></div><div><div class="price">Rs. 120</div><button>Order Now</button></div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 20
+File(s) Included: Practical_20.html, Practical_20.txt
+
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Details:
+Debugging Steps Performed: 1. Inspected layout misalignment in Chrome DevTools Elements & Computed Box Model panel.
+2. Checked Console & Network tab to detect 404 broken links (e.g., typo in href).
+3. Validated HTML via W3C Markup Validation Service (validator.w3.org) and CSS via W3C CSS Validator (jigsaw.w3.org/css-validator).
+4. Fixed unclosed tags, misspelled CSS properties, and broken links until 0 errors remained.

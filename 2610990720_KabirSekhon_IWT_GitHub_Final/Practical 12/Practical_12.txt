@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 12
+File(s) Included: Practical_12.html, Practical_12.txt
+
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Details:
+Complete HTML5/CSS3 implementation for Practical 12.

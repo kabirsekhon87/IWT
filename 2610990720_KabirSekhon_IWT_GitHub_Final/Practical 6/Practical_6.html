@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #ecfdf5; padding: 20px; color: #1e293b; }
+    .form-box { max-width: 680px; margin: auto; background: #fff; padding: 22px; border-radius: 10px; border: 1px solid #a7f3d0; }
+    h1 { color: #065f46; text-align: center; margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; }
+    td { padding: 7px 6px; font-size: 14px; }
+    input[type=text], input[type=password], select, textarea { width: 95%; padding: 6px; border: 1px solid #cbd5e1; border-radius: 4px; }
+    .btn { background: #059669; color: #fff; border: none; padding: 8px 18px; border-radius: 5px; font-weight: bold; }
+    .btn-reset { background: #64748b; color: #fff; border: none; padding: 8px 18px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h1>Chitkara University — Student Registration</h1>
+    <form action="#" method="post">
+      <table>
+        <tr><td>Full Name:</td><td><input type="text" name="fullname" value="Kabir Sekhon"></td></tr>
+        <tr><td>Password:</td><td><input type="password" name="pwd" value="********"></td></tr>
+        <tr><td>Gender:</td><td><input type="radio" name="gender" checked> Male <input type="radio" name="gender"> Female <input type="radio" name="gender"> Other</td></tr>
+        <tr><td>Skills:</td><td><input type="checkbox" checked> HTML5 <input type="checkbox" checked> CSS3 <input type="checkbox"> C Programming</td></tr>
+        <tr><td>Program:</td><td><select><option>B.E. CSE</option><option>B.E. AI &amp; ML</option><option>MBA</option></select></td></tr>
+        <tr><td>Address:</td><td><textarea rows="2">Chitkara University, Rajpura, Punjab</textarea></td></tr>
+        <tr><td colspan="2" align="center"><button type="submit" class="btn">Register</button> <button type="reset" class="btn-reset">Reset</button></td></tr>
+      </table>
+    </form>
+  </div>
+</body>
+</html>

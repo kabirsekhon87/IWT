@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 10
+File(s) Included: Practical_10.html, Practical_10.txt
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Details:
+Complete HTML5/CSS3 implementation for Practical 10.

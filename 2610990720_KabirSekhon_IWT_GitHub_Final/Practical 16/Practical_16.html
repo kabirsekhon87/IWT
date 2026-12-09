@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Pseudo-Classes & Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8fafc; padding: 24px; color: #1e293b; }
+    h1 { text-align: center; color: #0f4c81; }
+    h1::before { content: "★ "; color: #f59e0b; }
+    h1::after { content: " ★"; color: #f59e0b; }
+    .quote {
+      background: #eff6ff; border-left: 5px solid #2563eb; padding: 16px 20px;
+      margin: 16px 0; font-style: italic; border-radius: 6px;
+    }
+    .quote::before { content: "“"; font-size: 28px; color: #2563eb; font-weight: bold; }
+    .quote::after { content: "” — Styled via ::before & ::after"; font-size: 13px; color: #475569; font-style: normal; }
+    ul { list-style: none; padding: 0; }
+    li { background: #fff; padding: 10px 14px; margin-bottom: 8px; border: 1px solid #cbd5e1; border-radius: 6px; }
+    li::before { content: "✔ "; color: #16a34a; font-weight: bold; }
+    li:first-child { border-left: 5px solid #16a34a; font-weight: bold; }
+    li:nth-child(even) { background: #f1f5f9; }
+    li:hover { background: #dbeafe; }
+    .btn { background: #2563eb; color: #fff; padding: 10px 20px; border: none; border-radius: 6px; font-weight: bold; }
+    .btn::after { content: " →"; }
+    .btn:hover { background: #1e40af; }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-Classes &amp; Pseudo-Elements</h1>
+  <div class="quote">Good design is as little design as possible.</div>
+  <ul>
+    <li>First Item (:first-child highlighted with green accent)</li>
+    <li>Second Item (:nth-child(even) shaded background)</li>
+    <li>Third Item (::before inserts green checkmark automatically)</li>
+    <li>Fourth Item (:hover changes background interactively)</li>
+  </ul>
+  <button class="btn">Explore More</button>
+</body>
+</html>

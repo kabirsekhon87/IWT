@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Information - B.E. CSE</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8fafc; padding: 20px; color: #1e293b; }
+    h1, h2 { color: #0369a1; }
+    nav { background: #e0f2fe; padding: 10px; border-radius: 6px; margin-bottom: 16px; }
+    nav a { margin-right: 15px; color: #0369a1; font-weight: bold; text-decoration: none; }
+    .grid { display: flex; gap: 20px; }
+    .col { flex: 1; background: #fff; padding: 16px; border-radius: 8px; border: 1px solid #cbd5e1; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #94a3b8; padding: 8px; text-align: left; }
+    th { background: #0369a1; color: white; }
+  </style>
+</head>
+<body>
+  <h1 style="margin-top:0;">Chitkara University — Course Information Portal</h1>
+  <nav>
+    <a href="#streams">Streams &amp; Specializations</a>
+    <a href="#roadmap">Semester Roadmap</a>
+    <a href="#summary">Course Table</a>
+  </nav>
+  <div class="grid">
+    <div class="col" id="streams">
+      <h2>Engineering &amp; Specializations (Nested List)</h2>
+      <ul>
+        <li><b>B.E. Computer Science</b>
+          <ol type="a">
+            <li>Artificial Intelligence &amp; Machine Learning</li>
+            <li>Full Stack Web Development</li>
+            <li>Cyber Security &amp; Cloud Computing</li>
+          </ol>
+        </li>
+        <li><b>B.E. Electronics &amp; Communication</b>
+          <ul>
+            <li>Embedded Systems</li>
+            <li>VLSI Design</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="col" id="summary">
+      <h2>Semester 1 Subjects Table</h2>
+      <table>
+        <tr><th>Code</th><th>Subject</th><th>Credits</th></tr>
+        <tr><td>26CSE0105</td><td>Structured Programming (C)</td><td>4</td></tr>
+        <tr><td>26CSE0106</td><td>Intro to Web Technologies</td><td>4</td></tr>
+        <tr><td>26MAT0101</td><td>Multivariable Calculus</td><td>4</td></tr>
+      </table>
+      <p style="margin-top:12px;">More info: <a href="https://www.chitkara.edu.in" target="_blank">Official Portal</a></p>
+    </div>
+  </div>
+</body>
+</html>

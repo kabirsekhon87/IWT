@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 11
+File(s) Included: Practical_11.html, styles.css, Practical_11.txt
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Details:
+Demonstrates inline, internal, and external CSS (styles.css) covering selectors, colors, units, typography, and text styling.

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Student Portal | Chitkara University</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #ffffff; color: #111827; line-height: 1.5; }
+    .skip-link { background: #1e3a8a; color: #fff; padding: 6px 12px; display: inline-block; font-size: 12px; text-decoration: none; }
+    header { background: #111827; color: #fff; padding: 18px 24px; }
+    nav { background: #1f2937; padding: 10px 24px; }
+    nav a { color: #f9fafb; margin-right: 18px; text-decoration: underline; font-weight: bold; }
+    main { padding: 20px 24px; }
+    .box { border: 2px solid #1e3a8a; border-radius: 8px; padding: 16px; margin-bottom: 16px; background: #f8fafc; }
+    label { display: block; font-weight: bold; margin-top: 8px; }
+    input, select { width: 96%; padding: 8px; border: 2px solid #374151; border-radius: 4px; margin-top: 4px; }
+    button { margin-top: 12px; background: #1e3a8a; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; font-weight: bold; }
+    footer { background: #111827; color: #e5e7eb; text-align: center; padding: 10px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to Main Content (Keyboard Accessible)</a>
+  <header role="banner">
+    <h1 style="margin:0;">Chitkara University — Accessible Student Portal</h1>
+  </header>
+  <nav aria-label="Primary Navigation">
+    <a href="#main-content" tabindex="1">Home</a>
+    <a href="#enquiry" tabindex="2">Enquiry Form</a>
+    <a href="#footer" tabindex="3">Contact</a>
+  </nav>
+  <main id="main-content" role="main">
+    <section class="box" aria-labelledby="about-heading">
+      <h2 id="about-heading" style="margin-top:0;color:#1e3a8a;">Accessibility Enhancements (WCAG 2.1)</h2>
+      <p>This portal uses high-contrast colors, semantic landmarks (<code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>), ARIA labels, keyboard <code>tabindex</code> navigation, and explicit form labels.</p>
+    </section>
+    <section class="box" id="enquiry" aria-labelledby="form-heading">
+      <h2 id="form-heading" style="margin-top:0;color:#1e3a8a;">Accessible Student Enquiry Form</h2>
+      <form aria-label="Student Enquiry Form">
+        <label for="sname">Full Name (required):</label>
+        <input id="sname" name="sname" type="text" required aria-required="true" value="Kabir Sekhon">
+        <label for="semail">University Email (required):</label>
+        <input id="semail" name="semail" type="email" required aria-required="true" value="kabir.sekhon@chitkara.edu.in">
+        <button type="submit">Submit Enquiry</button>
+      </form>
+    </section>
+  </main>
+  <footer id="footer" role="contentinfo">&copy; 2026 Chitkara University | Accessible Web Portal</footer>
+</body>
+</html>

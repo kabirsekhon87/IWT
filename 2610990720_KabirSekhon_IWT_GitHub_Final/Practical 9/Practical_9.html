@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal - UI/UX Design</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #1e293b; }
+    header { background: #1e293b; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #cbd5e1; margin-left: 16px; text-decoration: none; font-size: 14px; }
+    .container { padding: 20px 24px; }
+    .cards { display: flex; gap: 16px; margin-bottom: 18px; }
+    .card { flex: 1; background: #fff; padding: 16px; border-radius: 10px; border-top: 4px solid #2563eb; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .feedback { background: #dcfce7; border: 1px solid #86efac; color: #166534; padding: 10px 14px; border-radius: 6px; margin-bottom: 16px; font-weight: bold; }
+    .panel { background: #fff; padding: 16px; border-radius: 10px; border: 1px solid #cbd5e1; }
+    input, textarea { width: 96%; padding: 8px; margin: 6px 0 10px; border: 1px solid #cbd5e1; border-radius: 5px; }
+    button { background: #2563eb; color: #fff; border: none; padding: 9px 18px; border-radius: 6px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong style="font-size:18px;">Chitkara Student Portal</strong></div>
+    <nav><a href="#dash">Dashboard</a><a href="#courses">Courses</a><a href="#support">Helpdesk</a></nav>
+  </header>
+  <div class="container">
+    <div class="feedback">&#10004; Status: Semester 1 Registration Confirmed for Kabir Sekhon (2610990720)</div>
+    <div class="cards" id="dash">
+      <div class="card"><h3 style="margin:0;color:#2563eb;">Attendance</h3><p style="font-size:22px;font-weight:bold;margin:8px 0;">92%</p></div>
+      <div class="card"><h3 style="margin:0;color:#2563eb;">Enrolled Subjects</h3><p style="font-size:22px;font-weight:bold;margin:8px 0;">6</p></div>
+      <div class="card"><h3 style="margin:0;color:#2563eb;">Pending Tasks</h3><p style="font-size:22px;font-weight:bold;margin:8px 0;">1 Lab File</p></div>
+    </div>
+    <div class="panel" id="support">
+      <h2 style="margin-top:0;color:#1e293b;">Quick Helpdesk Query</h2>
+      <form>
+        <input type="text" placeholder="Subject" value="Practical File Submission Inquiry">
+        <textarea rows="2" placeholder="Describe your query...">Requesting confirmation for IWT lab submission deadline.</textarea>
+        <button type="submit">Submit Ticket</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

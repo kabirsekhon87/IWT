@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 24
+File(s) Included: Practical_24.html, Practical_24.txt
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Details:
+Mini Project Overview: Chitkara TechHub integrates semantic HTML5 landmarks, responsive Bootstrap 5 grid and navbar, custom CSS3 hover transitions, HTML5 form validation, WCAG accessibility attributes, optimized assets, and live deployment on GitHub Pages.

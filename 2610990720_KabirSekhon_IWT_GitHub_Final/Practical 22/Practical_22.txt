@@ -1,0 +1,17 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 22
+File(s) Included: Practical_22.sh, Practical_22.txt
+
+Aim:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Details:
+Deployment Steps: 1. Created a public GitHub repository named 'chitkara-portal'.
+2. Placed index.html, styles.min.css, and optimized assets in the project root.
+3. Initialized Git locally, committed files, and pushed to the 'main' branch.
+4. Navigated to Settings -> Pages -> Selected branch 'main' and '/ (root)' -> Saved.
+5. Verified HTTPS live deployment at https://kabirsekhon.github.io/chitkara-portal/.

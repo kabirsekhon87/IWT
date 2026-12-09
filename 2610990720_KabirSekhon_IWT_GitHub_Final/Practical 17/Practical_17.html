@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transforms, Transitions & Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; padding: 24px; text-align: center; }
+    @keyframes floatUp {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .stage { display: flex; justify-content: center; gap: 22px; margin-top: 26px; }
+    .box {
+      width: 240px; background: #1e293b; border: 2px solid #38bdf8; border-radius: 12px; padding: 18px;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .box:hover { transform: translateY(-8px) scale(1.04); box-shadow: 0 12px 24px rgba(56,189,248,0.3); }
+    .rotated { transform: rotate(-3deg); border-color: #a78bfa; }
+    .animated { animation: floatUp 2.5s infinite ease-in-out; border-color: #34d399; }
+    .btn {
+      margin-top: 24px; background: #38bdf8; color: #0f172a; border: none; padding: 12px 26px;
+      border-radius: 25px; font-weight: bold; transition: transform 0.3s, background 0.3s;
+    }
+    .btn:hover { transform: scale(1.08); background: #7dd3fc; }
+  </style>
+</head>
+<body>
+  <h1 style="color:#38bdf8;margin-top:0;">CSS Transforms, Transitions &amp; Keyframes</h1>
+  <p style="color:#94a3b8;">Hover cards for smooth transitions, scale &amp; lift transforms.</p>
+  <div class="stage">
+    <div class="box"><h3 style="color:#38bdf8;">Transition Card</h3><p>Smoothly lifts and scales <code>1.04x</code> on hover over 0.35s.</p></div>
+    <div class="box rotated"><h3 style="color:#c4b5fd;">Transform: Rotate</h3><p>Applies <code>transform: rotate(-3deg)</code> for dynamic tilt.</p></div>
+    <div class="box animated"><h3 style="color:#6ee7b7;">@keyframes Float</h3><p>Continuously animates vertically via <code>@keyframes floatUp</code>.</p></div>
+  </div>
+  <button class="btn">Interactive Animated Button</button>
+</body>
+</html>

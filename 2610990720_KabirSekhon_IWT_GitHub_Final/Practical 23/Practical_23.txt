@@ -1,0 +1,13 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Kabir Sekhon
+Roll No.: 2610990720
+Group: G9B
+Submitted To: Abhishek Khanna (Professor, CSE)
+Practical No.: 23
+File(s) Included: Practical_23.sh, Practical_23.txt
+
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Details:
+Maintenance Checklist: Regularly auditing a live site ensures reliability: updated academic dates, ran link checker to fix 404 links, validated updated HTML5/CSS3 markup, verified WCAG contrast and keyboard navigation, and pushed the maintenance commit to redeploy automatically on GitHub Pages.

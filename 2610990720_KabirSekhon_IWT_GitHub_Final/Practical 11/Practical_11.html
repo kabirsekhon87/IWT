@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Styling Methods - Kabir Sekhon</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal CSS -->
+  <style>
+    body { font-family: Georgia, serif; background: #eef4ff; margin: 0; padding: 20px; color: #1e293b; }
+    .card { background: #ffffff; padding: 18px; border-radius: 10px; border: 2px solid #93c5fd; margin-bottom: 14px; }
+    h2 { color: #1d4ed8; text-transform: uppercase; letter-spacing: 1px; font-size: 1.2rem; }
+  </style>
+</head>
+<body>
+  <!-- Inline CSS -->
+  <header style="background: #1e3a8a; color: #ffffff; text-align: center; padding: 18px; border-radius: 10px; margin-bottom: 16px;">
+    <h1 style="margin: 0; font-size: 2rem;">CSS Styling Demonstration</h1>
+    <p style="margin: 4px 0 0; font-size: 0.95rem;">Inline, Internal &amp; External CSS | Kabir Sekhon (G9B)</p>
+  </header>
+  <div class="card">
+    <h2>Typography &amp; Units</h2>
+    <p class="ext-text">This paragraph is styled via <b>External CSS</b> using relative units (<code>1rem</code>), custom line-height (<code>1.6</code>), and hex colors.</p>
+  </div>
+  <div class="card">
+    <h2>Color &amp; Text Styling</h2>
+    <p style="color: #047857; font-weight: bold; text-decoration: underline;">This line demonstrates Inline CSS overriding default text styling.</p>
+  </div>
+</body>
+</html>

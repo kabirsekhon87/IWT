@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors & Specificity - Kabir Sekhon</title>
+  <style>
+    /* Element Selector & Inheritance */
+    body { font-family: Arial, sans-serif; background: #f3e8ff; color: #1e293b; padding: 20px; }
+    /* ID Selector (High Specificity: 100) */
+    #profile-header { background: #581c87; color: #ffffff; padding: 18px; border-radius: 10px; text-align: center; }
+    /* Class Selector (Specificity: 10) */
+    .card { background: #ffffff; border: 2px solid #c084fc; border-radius: 10px; padding: 16px; margin-top: 14px; }
+    /* Combined Descendant Selector */
+    .card h2 { color: #7e22ce; border-bottom: 2px solid #e9d5ff; padding-bottom: 6px; margin-top: 0; }
+    .highlight { color: #b91c1c; font-weight: bold; }
+    /* Attribute Selector */
+    input[type="text"] { border: 2px solid #7e22ce; padding: 7px; border-radius: 5px; width: 60%; }
+  </style>
+</head>
+<body>
+  <div id="profile-header">
+    <h1 style="margin:0;">Student Profile — Kabir Sekhon</h1>
+    <p style="margin:4px 0 0;">Roll No: 2610990720 | Group: G9B | B.E. CSE</p>
+  </div>
+  <div class="card">
+    <h2>Selector &amp; Specificity Demo</h2>
+    <p>This text inherits <code>font-family</code> and <code>color</code> from <code>body</code>.</p>
+    <p class="highlight">Class selector (.highlight) overrides inherited text color due to higher specificity.</p>
+  </div>
+  <div class="card">
+    <h2>Attribute Selector Demo</h2>
+    <input type="text" value="Styled via input[type='text'] selector">
+  </div>
+</body>
+</html>
